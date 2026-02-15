@@ -1,0 +1,5 @@
+video_path,expected,predicted,accuracy
+C:\Users\Krishang Ashwini\Desktop\LIPREADING\chaplin\data\clips\hellohowareyou.mp4,hello how are you,HELLO HOW ARE YOU,100.0
+C:\Users\Krishang Ashwini\Desktop\LIPREADING\chaplin\data\clips\iamfineiamfine.mp4,"I am fine ,I am fine",I AM FINE I AM FINE,97.43589743589743
+C:\Users\Krishang Ashwini\Desktop\LIPREADING\chaplin\data\clips\mynameislynch.mp4, my name is krish,MY NAME IS LYNCH,72.72727272727273
+C:\Users\Krishang Ashwini\Desktop\LIPREADING\chaplin\data\clips\goodjob.mp4,good job,GOOD JOB,100.0

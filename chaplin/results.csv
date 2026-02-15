@@ -1,0 +1,18 @@
+timestamp,filename,predicted,actual,similarity,video
+2025-11-05 23:46:10,clip_1762366560224.mp4,Pretty good.,pretty girl,0.7,
+2025-11-05 23:49:27,clip_1762366758895.mp4,Superb.,superb,0.92,
+,,Very Good.,prettier,0.2222222222222222,data\clips\clip_1762367122975.mp4
+,,Your talk is a pity.,krishang is pretty,0.4736842105263157,data\clips\clip_1762367164515.mp4
+,,Hello.,hello,0.9090909090909092,data\clips\clip_1762367281349.mp4
+,,HELLO HOW ARE YOU.,Hello how are you,0.9714285714285714,data\clips\clip_1762923224124.mp4
+,,THANK YOU.,THANK YOU,0.9473684210526316,data\clips\clip_1762923369293.mp4
+,,Hello.,Hello,0.9090909090909092,data\clips\clip_1762923873620.mp4
+,,Hi how are you.,Hi how are you,0.9655172413793104,data\clips\clip_1762923897747.mp4
+,,,,,data\clips\clip_1762924223502.mp4
+,,,,,data\clips\clip_1762924224590.mp4
+,,You.,,,data\clips\clip_1762924225695.mp4
+,,"Hello, I'd be happy to help you with the transcription. Could you please provide the text you need assistance with?",,,data\clips\clip_1762924226988.mp4
+,,,,,data\clips\clip_1762924236687.mp4
+,,,,,data\clips\clip_1762924237817.mp4
+,,On.,,,data\clips\clip_1762924239084.mp4
+,,You.,,,data\clips\clip_1762924240205.mp4

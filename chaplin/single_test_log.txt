@@ -1,0 +1,1 @@
+C:\Users\Krishang Ashwini\Desktop\LIPREADING\chaplin\data\clips\hellohowareyou.mp4, Expected: hello how are you, Predicted: HELLO HOW ARE YOU, Accuracy: 100.00%

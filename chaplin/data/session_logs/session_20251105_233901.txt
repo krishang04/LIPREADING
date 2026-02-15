@@ -1,0 +1,4 @@
+23:39:22 | You are so pretty. | 90.58%
+
+=== SESSION METRICS ===
+Accuracy: 100.00% | Precision: 1.00 | Recall: 1.00 | F1: 1.00 | Avg Conf: 90.58%
